@@ -1,10 +1,10 @@
 {
   "status": "SUCCESS_ZERO_RESULTS",
   "message": "Scan completed, but no verified open tenders met all strict rules.",
-  "updated_at": "2026-12-25T05:06:14.962219+00:00",
+  "updated_at": "2026-12-25T13:18:27.389318+00:00",
   "details": [
     "Charging point operations: 0 verified tender(s).",
-    "Solar: RuntimeError: Tavily connection error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "Solar: 0 verified tender(s).",
     "Bus operations (gross cost only): 0 verified tender(s).",
     "Bus body building: 0 verified tender(s)."
   ]
