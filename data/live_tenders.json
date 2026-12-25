@@ -1,11 +1,11 @@
 {
   "data_source": "LIVE_FETCHED_DATA",
-  "generated_at": "2026-12-24T22:35:56.965014+00:00",
+  "generated_at": "2026-12-25T05:06:14.961988+00:00",
   "record_count": 0,
   "tenders": [],
   "source_summary": [
     "Charging point operations: 0 verified tender(s).",
-    "Solar: 0 verified tender(s).",
+    "Solar: RuntimeError: Tavily connection error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
     "Bus operations (gross cost only): 0 verified tender(s).",
     "Bus body building: 0 verified tender(s)."
   ]
